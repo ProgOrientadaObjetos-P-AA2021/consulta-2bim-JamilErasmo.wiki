@@ -6,11 +6,8 @@ Una interfaz no puede ser instanciada
 Una referencia de interfaz puede señalar objetos de sus clases de implementación
 Una interfaz puede extenderse desde una o varias interfaces. Una clase puede extender solo una clase pero implementar cualquier cantidad de interfaces
 Vamos a definir el interfaz Cantante, un interfaz muy simple que sólo posee un método: cantar.
-
-## Crear el fichero Cantante.java
-
-### Agregar el siguiente código:
-           
+### Crear el fichero Cantante.java
+### Agregar el siguiente código:         
 ### public interface Cantante
             {
 	            public void cantar();
