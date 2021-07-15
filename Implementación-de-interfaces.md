@@ -4,3 +4,6 @@
 class nombreclase extends superclase implements interface {
 // cuerpo-clase
 }
+
+
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-JamilErasmo/blob/main/1.png)
